@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A handcrafted emotional birthday gift journey with memories, a letter, and a final surprise."
+    />
+    <title>I Made Something For You</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Great+Vibes&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <span class="aura aura-one"></span>
+      <span class="aura aura-two"></span>
+      <span class="aura aura-three"></span>
+      <div id="particleLayer" class="particle-layer"></div>
+    </div>
+
+    <!-- Optional audio support: set data-src to your music file, for example assets/music/background.mp3. -->
+    <audio id="backgroundMusic" data-src="" loop preload="none"></audio>
+
+    <main class="journey">
+      <section id="invitation" class="level invitation-level" aria-label="Secret invitation">
+        <div class="glass-card invitation-card">
+          <p class="level-kicker">Secret invitation</p>
+          <h1>I made something for you <span aria-hidden="true">❤️</span></h1>
+          <p class="soft-copy">Open it when you're ready...</p>
+          <button id="openGiftButton" class="gift-button" type="button" aria-label="Open gift">
+            <span class="gift gift-large" aria-hidden="true">
+              <span class="gift-lid"></span>
+              <span class="gift-body"></span>
+              <span class="gift-ribbon-v"></span>
+              <span class="gift-ribbon-h"></span>
+              <span class="gift-shine shine-one"></span>
+              <span class="gift-shine shine-two"></span>
+            </span>
+            <span class="primary-button">Open Gift</span>
+          </button>
+        </div>
+      </section>
+
+      <section id="memoryHunt" class="level memory-hunt-level" aria-label="Memory hunt game">
+        <div class="level-shell compact-shell">
+          <div class="level-heading">
+            <p class="level-kicker">Level 2</p>
+            <h2>One box has the next piece of us.</h2>
+            <p>Choose carefully. The right gift knows where the story continues.</p>
+          </div>
+
+          <div id="giftGrid" class="gift-grid" aria-live="polite"></div>
+          <p id="huntMessage" class="hunt-message">Tap a gift box.</p>
+        </div>
+      </section>
+
+      <section id="story" class="level story-level" aria-label="Our story timeline">
+        <div class="level-shell">
+          <div class="level-heading story-heading">
+            <p class="level-kicker">Level 3</p>
+            <h2>Our story, in little pieces.</h2>
+            <p>Some moments stay quietly in the heart. These are a few of mine.</p>
+          </div>
+
+          <div id="storyTimeline" class="timeline"></div>
+
+          <div class="continue-wrap">
+            <button id="openLetterButton" class="secondary-button" type="button">Read the Letter</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="letter" class="level letter-level" aria-label="Birthday letter">
+        <div class="letter-shell">
+          <div class="paper-card">
+            <p class="level-kicker">Level 4</p>
+            <h2>To my favorite person,</h2>
+            <p id="typedLetter" class="typed-letter"></p>
+            <span class="letter-signature">With all my heart</span>
+            <button id="surpriseButton" class="secondary-button paper-button" type="button">Open the Surprise</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="surprise" class="level surprise-level" aria-label="Surprise box">
+        <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+        <div class="level-shell surprise-shell">
+          <div class="level-heading">
+            <p class="level-kicker">Level 5</p>
+            <h2>There is one more thing.</h2>
+            <p>Tap the box and let it open slowly.</p>
+          </div>
+
+          <button id="revealBoxButton" class="reveal-box-button" type="button" aria-label="Open surprise box">
+            <span class="gift gift-surprise" aria-hidden="true">
+              <span class="gift-lid"></span>
+              <span class="gift-body"></span>
+              <span class="gift-ribbon-v"></span>
+              <span class="gift-ribbon-h"></span>
+            </span>
+          </button>
+
+          <div id="floatingMemories" class="floating-memories" aria-label="Floating memories"></div>
+          <p id="voiceNoteHint" class="voice-note">Optional voice note can live here.</p>
+        </div>
+      </section>
+
+      <section id="ending" class="level ending-level" aria-label="Emotional ending">
+        <div id="endingMontage" class="ending-montage" aria-hidden="true"></div>
+        <div class="ending-stars" aria-hidden="true"></div>
+        <div class="ending-copy" aria-live="polite">
+          <p id="endingLine"></p>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
